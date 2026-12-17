@@ -2,7 +2,7 @@
 
 DeepSeek Harness 的独立 MCP 配置 bundle：三行 `@deepseek-ai/dsh-mcp-client` 配置，context7 文档检索默认启用，Playwright 浏览器与 codebase-memory 代码图谱默认禁用。纯配置，无 Host / Client 入口，没有自研界面。
 
-> 兼容 DSH 0.3.0-rc.3 · 当前版本 0.1.0 · 源码 [XiaoleC05/dsh-workbench](https://github.com/XiaoleC05/dsh-workbench)（`packages/mcp-config`） · [变更日志](CHANGELOG.md) · [MIT 许可](LICENSE)
+> 兼容 DSH 0.3.0-rc.3 · 当前版本 0.1.0 · 源码 [XiaoleC05/dsh-mcp-config](https://github.com/XiaoleC05/dsh-mcp-config) · [变更日志](CHANGELOG.md) · [MIT 许可](LICENSE)
 
 ## 兼容性与来源
 
@@ -26,7 +26,7 @@ DeepSeek Harness 的独立 MCP 配置 bundle：三行 `@deepseek-ai/dsh-mcp-clie
 
 ## 安装
 
-发布源是 monorepo GitHub Releases：tag `mcp-config-v0.1.0`，资产 `dsh-mcp-config-0.1.0.tgz`。在 DSH 的「插件 → 添加插件」中选择 Release 资产；开发时选择 `packages/mcp-config`，或在会话中执行：
+发布源是 独立仓库 GitHub Releases：tag `mcp-config-v0.1.0`，资产 `dsh-mcp-config-0.1.0.tgz`。在 DSH 的「插件 → 添加插件」中选择 Release 资产；开发时选择 本仓库根目录，或在会话中执行：
 
 ```text
 plugin_manager install_bundle target="link:D:\path\dsh-workbench\packages\mcp-config"
@@ -67,4 +67,4 @@ npm test
 
 ## 许可
 
-MIT，版权归 XiaoleC05。见 [LICENSE](LICENSE) 与 [CHANGELOG.md](CHANGELOG.md)；源码在 [XiaoleC05/dsh-workbench](https://github.com/XiaoleC05/dsh-workbench) 的 `packages/mcp-config`。
+MIT，版权归 XiaoleC05。见 [LICENSE](LICENSE) 与 [CHANGELOG.md](CHANGELOG.md)；源码在 [XiaoleC05/dsh-workbench](https://github.com/XiaoleC05/dsh-workbench) 的 本仓库根目录。
